@@ -1,4 +1,4 @@
-:::writing{variant="standard" id="73522"}
+
 # NEXUS AI – The Idea Discovery Engine
 
 An AI-powered research companion that helps users discover hidden connections between documents and explore new ideas.
